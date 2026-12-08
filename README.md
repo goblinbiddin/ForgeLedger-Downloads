@@ -20,7 +20,9 @@ Windows desktop utility · Local stockpile · Spoiler-aware progression
 
 ForgeLedger is an independent companion utility for Valheim. Plan equipment and workshop upgrades, track your stockpile, and calculate what you still need for your next adventure.
 
-![Gather, deposit, craft — the Viking's workflow](assets/forgeledger-workflow.png)
+![Illustrated ForgeLedger interface preview showing equipment goals, workshop controls and material requirements](assets/forgeledger-interface.png)
+
+*Illustrated preview of the refreshed interface, using example values; not an application screenshot.*
 
 | Plan | Track |
 | :--- | :--- |
@@ -29,6 +31,14 @@ ForgeLedger is an independent companion utility for Valheim. Plan equipment and 
 | **Material ledger** — compare direct costs and raw requirements. | **Progression** — unlock content as you play, or reveal the supported catalog. |
 
 > ForgeLedger is a manual planning companion, not an automatic game-save reader. You decide what to track.
+
+## From the wilderness to the workshop
+
+![Gather, deposit, craft — the Viking's workflow](assets/forgeledger-workflow.png)
+
+ForgeLedger counts your existing stockpile toward your goals, so you can plan expeditions around what is still missing.
+
+![Illustrative material ledger: 20 wood required, 12 owned, 8 missing; 10 stone required, 10 owned, none missing](assets/forgeledger-ledger.png)
 
 ## Getting started
 
@@ -45,7 +55,7 @@ Use current quality **0** for uncrafted gear. The raw and direct material lists 
 
 <div align="center">
 
-### Ready to visit the forge?
+[![View Windows releases, packages and installation instructions](assets/forgeledger-download.png)](https://github.com/goblinbiddin/ForgeLedger-Downloads/releases)
 
 [**View Windows releases →**](https://github.com/goblinbiddin/ForgeLedger-Downloads/releases)
 
