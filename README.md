@@ -1,16 +1,14 @@
 <div align="center">
 
-# ⚒ FORGELEDGER ⚒
+# ForgeLedger
+
+![ForgeLedger — plan your gear, know your materials](assets/forgeledger-hero.png)
 
 **A Viking's guide to resource management**
 
-*Plan your gear. Count your materials. Make every expedition count.*
-
-[**↓ DOWNLOAD FOR WINDOWS**](https://github.com/goblinbiddin/ForgeLedger-Downloads/releases)
+[**↓ Windows downloads**](https://github.com/goblinbiddin/ForgeLedger-Downloads/releases) · [Features](#your-adventure-your-ledger) · [Getting started](#getting-started) · [Help & feedback](#help--feedback)
 
 Windows desktop utility · Local stockpile · Spoiler-aware progression
-
-[Features](#your-adventure-your-ledger) · [Getting started](#getting-started) · [Downloads](#downloads) · [Help & feedback](#help--feedback)
 
 </div>
 
@@ -18,30 +16,30 @@ Windows desktop utility · Local stockpile · Spoiler-aware progression
 
 ## Your adventure, your ledger
 
-You have a new sword to forge, armor to upgrade, a workshop to expand, and a chest full of materials. How much more do you actually need?
+**What do I still need to go get?**
 
-ForgeLedger is an unofficial companion utility for **Valheim** that keeps your crafting goals, workshop and resource stockpile together. It calculates what is missing instead of making you count every ingredient by hand.
+ForgeLedger is an independent companion utility for Valheim. Plan equipment and workshop upgrades, track your stockpile, and calculate what you still need for your next adventure.
 
-| | Plan your next adventure |
-| :---: | :--- |
-| ⚔ | **Equipment planning** — Set your current and desired equipment quality, and plan multiple crafting goals together. |
-| ⚒ | **Workshop planning** — Account for the crafting stations and upgrades you already own, and budget those still needed. |
-| ◈ | **Material ledger** — Compare direct ingredients and raw gathering requirements, accounting for materials in stock and modeled processing chains. |
-| ▣ | **Stockpile & expeditions** — Record the loot you bring home, update your inventory, and review past deposits. |
-| ✓ | **Craft, upgrade & build** — Record a completed step and consume its materials from your tracked stockpile, including supported intermediate processing. |
-| ◇ | **Spoiler-aware progression** — Reveal the world as you explore it, or open the full supported tech tree whenever you choose. |
+![Gather, deposit, craft — the Viking's workflow](assets/forgeledger-workflow.png)
 
-> **Bring your own adventure.** ForgeLedger is a manual planning companion, not an automatic game-save reader. You decide what to track and when to record it.
+| Plan | Track |
+| :--- | :--- |
+| **Equipment** — plan gear, quality upgrades and quantities. | **Stockpile** — record what you own and deposit expedition loot. |
+| **Workshop** — budget crafting stations and upgrades. | **Crafting** — consume tracked materials and supported intermediates. |
+| **Material ledger** — compare direct costs and raw requirements. | **Progression** — unlock content as you play, or reveal the supported catalog. |
+
+> ForgeLedger is a manual planning companion, not an automatic game-save reader. You decide what to track.
 
 ## Getting started
 
-1. **Download** the Windows package from the Releases page and follow its included instructions.
-2. **Choose your progression.** Start fresh and reveal milestones as you play, or disable spoiler protection to see the full supported catalog.
-3. **Add your goals.** Select the equipment you want, its current quality, target quality and quantity. Use current quality 0 for an item you have not crafted yet.
-4. **Record your stockpile and workshop.** Mark the stations you already own and enter your material quantities.
-5. **Gather, deposit, craft.** Use the material ledger to plan a trip, add your haul when you return, and record completed crafting steps.
+1. Download the Windows package when available and follow the release instructions below.
+2. Choose your progression style: spoiler protection or the full supported catalog.
+3. Add equipment goals, mark owned stations and record your stockpile.
+4. Gather what you need, deposit your haul, and record completed crafting steps.
 
-> The raw and direct material lists are alternative views of your requirements. Do not add them together!
+Use current quality **0** for uncrafted gear. The raw and direct material lists are alternatives, not additive.
+
+---
 
 ## Downloads
 
