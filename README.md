@@ -55,6 +55,8 @@ ForgeLedger is an unofficial companion utility for **Valheim** that keeps your c
 
 This repository is the public distribution home for ForgeLedger. When a Windows release is available, its downloadable package and version-specific instructions will appear under **Releases**. If there are no published releases yet, check back after the first build is posted.
 
+**No public build has been released yet.** When one is approved, download the Windows ZIP asset, not GitHub's automatically generated source archives (which contain only distribution documentation). Extract the entire ZIP, run `ForgeLedger.exe` and keep its supporting files together. No separate Python or Git installation is intended. Compatibility, checksums, usage terms and third-party notices will be confirmed with the first release.
+
 ### Keep your ledger safe
 
 Your tracked inventory, equipment goals, workshop ownership and progression are stored locally in the `.forgeledger` directory in your user home folder. Back up that directory before replacing or moving an installation. Use one instance of ForgeLedger at a time.
