@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "sequence": 9,
-  "archive": "ForgeLedger-Playtest-9.zip",
-  "sha256": "2f9dee76ac640f513c56a524dbc4630995804feb88c73c32975bca1b65c5a62d",
-  "size": 11339460,
-  "app_commit": "1af65cf65f9e3c25fb650c5b11bb3b5dcdfee58d",
+  "sequence": 10,
+  "archive": "ForgeLedger-Playtest-10.zip",
+  "sha256": "337a324f1b399fb9b0540b3ea4f2f51dad08527048b0e9dae998a06532faf251",
+  "size": 11355858,
+  "app_commit": "13754c11bbba49571b1eb537a0286190319e7a2b",
   "companion_commit": "514591707222fbaf841ca7ebc6d4098f618ae516",
   "companion_sha256": "869dd633462dbbdc2591da3400f4e800ffba08fa58159610b2d9d51d285053a6",
   "game_version": "1.0.32"
